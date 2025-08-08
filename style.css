@@ -1,0 +1,44 @@
+main{
+    text-align: center;
+}
+#calculadora{
+    display: flex;
+    justify-content: center;
+    
+}
+#formulario{
+    width: 50%;
+    padding: 20px 40px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+    border-radius: 10px;
+}
+.numeros{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+#valor1,#valor2{
+    width: 200px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+#botones{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+.button{
+    width: 150px;
+    background-color: darkslategrey;
+    color: azure;
+    border-color: black;
+    border-radius: 5px;
+    padding: 10px;
+}
+#resultado{
+    margin-top: 40px;
+    color: black;
+    font-size: 40px;
+    text-align: center;
+}
